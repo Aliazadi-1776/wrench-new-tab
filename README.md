@@ -55,10 +55,9 @@ wrench replaces the browser's default new-tab page with a calm workspace that st
 
 1. Download the Firefox ZIP from [Releases](../../releases).
 2. Open `about:debugging#/runtime/this-firefox`.
-3. Select **Load Temporary Add-on**.
-4. Choose the extracted `manifest.json`.
+3. Select **Load Temporary Add-on**, then choose the downloaded ZIP. If you already extracted it, choose `manifest.json` in the extracted folder.
 
-Permanent Firefox installation requires an AMO-signed package.
+Firefox removes temporary add-ons when it restarts. Permanent installation requires a package signed by Mozilla.
 
 ## Build
 
